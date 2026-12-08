@@ -1,5 +1,9 @@
-زر التنزيل في الصفحة بيشاور على asset اسمه nasr-pos-windows.zip
-في آخر إصدار (Release) على المستودع العام nasr-pos-site.
+التحميل بقى نسختين، والاتنين على نفس الإصدار (Release) على المستودع العام nasr-pos-site:
 
-لو حبيت تحط الملف هنا بدل الإصدارات، غيّر href بتاع الزر في index.html
-لـ downloads/nasr-pos-windows.zip — التفاصيل في README قسم «التنزيل».
+  نسخة EXE — ويندوز: nasr-pos-windows-exe-1.8.6.zip
+  نسخة ويب:            nasr-pos-web-1.8.5.zip
+
+الروابط في index.html مكتوبة بالإصدار نفسه (releases/download/v1.8.6/...) مش latest،
+لأن النسختين مش على نفس رقم الإصدار، فـ latest بيبقى ملتبس.
+
+لو حبيت تحط الملفات هنا بدل الإصدارات، غيّر href بتاع الأزرار لـ downloads/<اسم الملف>.

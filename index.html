@@ -338,31 +338,54 @@
   </section>
 
   <section class="download" id="download">
-    <div class="wrap dl-in">
-      <div class="dl-copy">
+    <div class="wrap">
+      <header class="sec-head dl-head">
         <p class="eyebrow">التنزيل</p>
-        <h2>نزّل نسخة ويندوز</h2>
-        <p class="lead">برنامج واحد لجهاز المحل. البيانات والنسخ الاحتياطية بتتحفظ على جهازك، والطباعة على الطابعة اللي عندك.</p>
-        <div class="dl-act">
-          <!-- DOWNLOAD: رابط مباشر لآخر إصدار على GitHub Releases، بيتحدّث لوحده مع كل إصدار -->
-          <a class="btn btn-gold btn-lg" href="https://github.com/yasergmover-sudo/nasr-pos-site/releases/latest/download/nasr-pos-windows.zip">
+        <h2>نزّل البرنامج — نسختين</h2>
+        <p class="lead">نفس البرنامج ونفس الواجهة. اختار النسخة اللي تناسب جهازك: نسخة EXE لويندوز بتشتغل لوحدها، أو نسخة ويب بتفتح في المتصفح.</p>
+      </header>
+
+      <div class="dl-cards">
+        <article class="dl-card">
+          <div class="dl-card-head">
+            <h3>نسخة EXE — ويندوز</h3>
+            <span class="dl-tag">الإصدار 1.8.6 · 4.02 ميجا</span>
+          </div>
+          <a class="btn btn-gold btn-lg" href="https://github.com/yasergmover-sudo/nasr-pos-site/releases/latest/download/nasr-pos-windows-exe.zip">
             <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
-            نزّل نسخة ويندوز
+            نزّل نسخة EXE — ويندوز 1.8.6
           </a>
-        </div>
-        <p class="dl-note">التفعيل بكود مربوط بجهازك. الكود بيتدخل مرة واحدة بعد أول تشغيل.</p>
-        <p class="dl-note">النافذة بتستخدم WebView2 اللي بييجي مع ويندوز 10 المحدّث وويندوز 11. لو مش موجود على الجهاز، البرنامج بيقولك ويديك لينك تحمّله.</p>
+          <div class="spec">
+            <div class="spec-row"><span class="spec-k">الملف</span><span class="spec-v"><code dir="ltr">nasr-pos-windows-exe.zip</code></span></div>
+            <div class="spec-row"><span class="spec-k">اللي جواها</span><span class="spec-v"><code dir="ltr">nasr-cashier.exe</code> + مجلد <code dir="ltr">public</code> + تعليمات</span></div>
+            <div class="spec-row"><span class="spec-k">التشغيل</span><span class="spec-v">فك الضغط في مجلد ثابت، وبعدها دبل كليك على <code dir="ltr">nasr-cashier.exe</code></span></div>
+            <div class="spec-row"><span class="spec-k">التثبيت</span><span class="spec-v">مش محتاج تثبيت</span></div>
+            <div class="spec-row"><span class="spec-k">الإنترنت</span><span class="spec-v">مش مطلوب</span></div>
+          </div>
+          <p class="dl-note">التفعيل بكود مربوط ببصمة الجهاز، بيتدخل مرة واحدة بعد أول تشغيل. البرنامج بيفتح واجهته في المتصفح اللي على الجهاز، من غير ما تحتاج تنزّل أي حاجة تانية.</p>
+        </article>
+
+        <article class="dl-card">
+          <div class="dl-card-head">
+            <h3>نسخة ويب — بتفتح في المتصفح</h3>
+            <span class="dl-tag">الإصدار 1.8.5 · 2.16 ميجا</span>
+          </div>
+          <a class="btn btn-ghost btn-lg" href="https://github.com/yasergmover-sudo/nasr-pos-site/releases/latest/download/nasr-pos-web.zip">
+            <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
+            نزّل نسخة الويب 1.8.5
+          </a>
+          <div class="spec">
+            <div class="spec-row"><span class="spec-k">الملف</span><span class="spec-v"><code dir="ltr">nasr-pos-web.zip</code></span></div>
+            <div class="spec-row"><span class="spec-k">اللي جواها</span><span class="spec-v"><code dir="ltr">server.js</code> + <code dir="ltr">routes</code> + <code dir="ltr">lib</code> + <code dir="ltr">public</code> + <code dir="ltr">package.json</code> + تعليمات</span></div>
+            <div class="spec-row"><span class="spec-k">المطلوب</span><span class="spec-v">Node.js 22.13 أو أحدث</span></div>
+            <div class="spec-row"><span class="spec-k">التشغيل</span><span class="spec-v"><code dir="ltr">npm start</code> ثم افتح <code dir="ltr">http://localhost:3000</code></span></div>
+            <div class="spec-row"><span class="spec-k">المكتبات</span><span class="spec-v">مفيش، <code dir="ltr">npm install</code> مش محتاج</span></div>
+          </div>
+          <p class="dl-note">نفس التفعيل بكود مربوط ببصمة الجهاز. السيرفر بيسمع على <code dir="ltr">127.0.0.1</code> لوحده؛ لو عايز جهاز تاني في المحل يفتحه: <code dir="ltr">POS_BIND=0.0.0.0 npm start</code>.</p>
+        </article>
       </div>
 
-      <div class="spec">
-        <div class="spec-row"><span class="spec-k">النظام</span><span class="spec-v">ويندوز 10 أو 11 · 64-بت</span></div>
-        <div class="spec-row"><span class="spec-k">التثبيت</span><span class="spec-v">ملف مضغوط، من غير تثبيت</span></div>
-        <div class="spec-row"><span class="spec-k">البيانات</span><span class="spec-v">على جهازك، في مجلد بره مجلد البرنامج</span></div>
-        <div class="spec-row"><span class="spec-k">الإنترنت</span><span class="spec-v">مش مطلوب</span></div>
-        <div class="spec-row"><span class="spec-k">الطباعة</span><span class="spec-v">حراري <span class="num">58mm / 80mm</span>، أو <span class="num">A4</span></span></div>
-        <div class="spec-row"><span class="spec-k">الشبكة</span><span class="spec-v">أجهزة المحل على نفس الشبكة</span></div>
-        <div class="spec-row"><span class="spec-k">النسخ الاحتياطي</span><span class="spec-v">يومي تلقائي</span></div>
-      </div>
+      <p class="dl-foot">البيانات والنسخ الاحتياطية على جهازك في <code dir="ltr">~/NasrPos-Data</code> و<code dir="ltr">~/NasrPos-Backups</code>. مفيش سيرفر بره المحل ومفيش اشتراك شهري.</p>
     </div>
   </section>
 
