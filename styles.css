@@ -268,7 +268,7 @@ h2.sec{font-size:var(--f-h2)}
 .dl-card .btn{width:100%;justify-content:center}
 .dl-card .spec{margin-top:var(--s6)}
 .dl-card .spec-v{text-align:start;font-weight:600;overflow-wrap:anywhere}
-.dl-card code,.dl-foot code{font-family:inherit;direction:ltr;unicode-bidi:isolate;font-weight:700}
+.dl-card code,.dl-foot code{font-family:inherit;direction:ltr;unicode-bidi:isolate;font-weight:700;white-space:nowrap}
 .dl-foot{margin-top:var(--s7);font-size:var(--f-sm);color:var(--muted);max-width:78ch}
 
 
