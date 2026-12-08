@@ -260,7 +260,7 @@ h2.sec{font-size:var(--f-h2)}
 .spec-cap{margin-top:var(--s4);font-size:var(--f-xs);color:var(--muted)}
 /* two editions side by side: same weight, different labels */
 .dl-head{max-width:62ch}
-.dl-cards{display:grid;grid-template-columns:1fr 1fr;gap:var(--s7);margin-top:var(--s7);align-items:start}
+.dl-cards{display:grid;grid-template-columns:1fr 1fr;gap:var(--s7);margin-top:var(--s7);align-items:stretch}
 .dl-card{padding:var(--s6);border:1px solid var(--line);border-radius:var(--r2);background:linear-gradient(160deg,rgba(217,178,94,.06),transparent 65%)}
 .dl-card-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;margin-bottom:var(--s5)}
 .dl-card-head h3{font-size:var(--f-h3)}
