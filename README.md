@@ -41,6 +41,12 @@ https://github.com/yasergmover-sudo/nasr-pos-site/releases/download/v1.8.9/nasr-
 النسخة الجديدة بتيجي من إصدار `v0.3.3` في `nasr-pos-v2`، وبتترفع هنا لأن المستودع ده
 العام واللي هناك خاص.
 
+> **تنبيه (8 ديسمبر):** حساب GitHub بيرفض تشغيل الـworkflows برسالة
+> «The job was not started because recent account payments have failed or your spending limit needs to be increased».
+> يعني `publish-site` مش هينشر لوحده لحد ما الفواتير تتظبط، والفشل بيبان كأنه عطل في الـworkflow وهو مش عطل.
+> لحد ما يتظبط: انشر يدوي — clone لـ`nasr-pos-site`، انسخ `site/` فوقه، كوميت، ودفع على `main` بالتوكن.
+> أول ما الفواتير تتظبط، أول تشغيل هيلاقي `site/` مطابق للمنشور ومش هيغيّر حاجة.
+
 ## النشر
 
 المجلد كله بيتنشر زي ما هو على أي استضافة ثابتة:
