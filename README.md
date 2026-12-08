@@ -17,18 +17,29 @@ downloads/            مكان ملف التنزيل (شوف تحت)
 
 ## التنزيل
 
-زر التنزيل في الصفحة بيشاور على آخر إصدار في المستودع العام:
+الصفحة فيها تلات أزرار، وكل واحد بيشاور على ملف في الإصدار العام `v1.8.9` في مستودع
+`nasr-pos-site` — الرابط مثبّت على التاج مش على `latest`، عشان الزر ما يتغيّرش تحته
+ملف تاني:
 
 ```
-https://github.com/yasergmover-sudo/nasr-pos-site/releases/latest/download/nasr-pos-windows.zip
+https://github.com/yasergmover-sudo/nasr-pos-site/releases/download/v1.8.9/Nasr-POS-1.8.9-setup-x64.exe   # مثبّت النسخة القديمة 1.8.9
+https://github.com/yasergmover-sudo/nasr-pos-site/releases/download/v1.8.9/Nasr-POS-0.3.3-x64.exe        # النسخة الجديدة 0.3.3
+https://github.com/yasergmover-sudo/nasr-pos-site/releases/download/v1.8.9/nasr-pos-web.zip              # نسخة الويب 1.8.9
 ```
 
-يعني ملف النسخة بيتحط **كـ asset في الإصدار** (Release) باسم `nasr-pos-windows.zip`،
-والرابط بيفضل ثابت مع كل إصدار جديد. مفيش تعديل في الكود مع كل نسخة.
+الملفات التلاتة بتتحط كـ assets في الإصدار نفسه، وكل واحد منهم متأكد إن رقم الإصدار
+اللي جواه هو اللي مكتوب على الصفحة:
 
-لو فضّلت الملف يبقى جوه المجلد نفسه بدل الإصدارات: حطّه في `downloads/` وغيّر `href`
-بتاع الزر في `index.html` (السطر اللي تحت تعليق `DOWNLOAD`) لـ
-`downloads/nasr-pos-windows.zip`. ساعتها الملف بيتنشر مع الصفحة، بس لازم ترفعه مع كل تحديث.
+| الملف | الحجم | رقم الإصدار جوه الملف | SHA-256 |
+| --- | --- | --- | --- |
+| `Nasr-POS-1.8.9-setup-x64.exe` | 5,132,452 | 1.8.9 | `008f21e3c63349e00bd4581516994071396d90175802fcffbb098900bab16ab9` |
+| `Nasr-POS-0.3.3-x64.exe` | 95,338,708 | 0.3.3 | `c71ce6cb078f76afb37c33977f95aadc2907f13c23a19fb90a20fd81c84bb89d` |
+| `nasr-pos-web.zip` | 2,266,864 | 1.8.9 (جوه `package.json`) | `43ca09d145aae4ad9060655b82dbf49d9cd763d83ea287ad509b4ea2e85c94b5` |
+
+المثبّت ونسخة الويب بيتعملوا من نفس الكوميت في الريبو الخاص `nasr` (تاج `cashier/v1.8.9`)،
+والبناء بيرفض أي إصدار رقمه مش متساوي بين `Cargo.toml` والـchangelog وحزمة الويب.
+النسخة الجديدة بتيجي من إصدار `v0.3.3` في `nasr-pos-v2`، وبتترفع هنا لأن المستودع ده
+العام واللي هناك خاص.
 
 ## النشر
 
